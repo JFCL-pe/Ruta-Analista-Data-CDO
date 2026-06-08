@@ -1,0 +1,22 @@
+# === Archivos temporales de Microsoft Office (Word, Excel, PowerPoint) ===
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# === Archivos de configuración del Sistema Operativo ===
+Thumbs.db
+.DS_Store
+
+# === Archivos de Python y Entornos Virtuales ===
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+
+# === SEGURIDAD: Credenciales y variables de entorno ===
+.env
+config.json
+secrets.txt
